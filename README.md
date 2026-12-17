@@ -2,6 +2,9 @@
 
 A full-stack MERN application that benchmarks your resume against a Job Description (JD) using Google Gemini, surfaces skill gaps, and runs an interactive mock interview with AI-powered answer evaluation.
 
+**Live Demo:** https://client-nine-phi-32.vercel.app/login  
+**Backend API:** https://prepareai.onrender.com/api/health
+
 ---
 
 ## Project Structure
